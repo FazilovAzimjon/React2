@@ -1,9 +1,9 @@
 import React from 'react'
 
-function Hello() {
+const Hello = () => {
   return (
     <div>
-      {/* <h1>Salom</h1> */}
+      
     </div>
   )
 }
